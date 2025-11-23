@@ -1,0 +1,32 @@
+name: match3_game
+description: A simple Match-3 (消消乐) game built with Flutter and Flame.
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+# Flutter 部分在本地 flutter create 后会自动补齐，这里只保留关键依赖展示。
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.11.0
+  # 可选：用于文字或 SVG 资源
+  flutter_svg: ^2.0.10
+  video_player: ^2.8.2
+  chewie: ^1.7.5
+  audioplayers: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/videos/
+    - assets/images/
+    - assets/audio/
+    - assets/audio/bom_1.mp3
